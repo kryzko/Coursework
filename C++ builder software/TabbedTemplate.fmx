@@ -1,0 +1,362 @@
+object TabbedForm: TTabbedForm
+  Left = 0
+  Top = 0
+  Caption = #1059#1087#1088#1072#1074#1083#1077#1085#1080#1077' '#1084#1072#1096#1080#1085#1082#1086#1081' Arduino'
+  ClientHeight = 538
+  ClientWidth = 395
+  Position = MainFormCenter
+  SystemStatusBar.BackgroundColor = claTomato
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop, iPhone, iPad]
+  OnCreate = FormCreate
+  OnClose = FormClose
+  OnKeyDown = FormKeyDown
+  OnKeyUp = FormKeyUp
+  OnShow = FormShow
+  DesignerMasterStyle = 0
+  object HeaderToolBar: TToolBar
+    Anchors = []
+    Size.Width = 395.000000000000000000
+    Size.Height = 48.000000000000000000
+    Size.PlatformDefault = False
+    StyleLookup = 'toolbarstyle'
+    TabOrder = 0
+    object ToolBarLabel: TLabel
+      Align = Contents
+      StyledSettings = [Family]
+      Size.Width = 395.000000000000000000
+      Size.Height = 48.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = 'toollabel'
+      TextSettings.Font.Size = 16.000000000000000000
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+      TextSettings.FontColor = claCadetblue
+      TextSettings.HorzAlign = Center
+      Text = 'Arduino-car'
+      object Circle2: TCircle
+        Fill.Color = claCrimson
+        Position.X = 128.000000000000000000
+        Position.Y = 16.000000000000000000
+        Size.Width = 17.000000000000000000
+        Size.Height = 18.000000000000000000
+        Size.PlatformDefault = False
+      end
+    end
+  end
+  object TimerClock: TTimer
+    Interval = 1
+    OnTimer = TimerClockTimer
+    Left = 336
+    Top = 9
+  end
+  object LayoutMain: TLayout
+    Align = Client
+    ClipChildren = True
+    Scale.X = 0.949999988079071000
+    Scale.Y = 0.949999988079071000
+    Size.Width = 415.789489746093800000
+    Size.Height = 515.789489746093800000
+    Size.PlatformDefault = False
+    TabOrder = 5
+    object TabControlMain: TTabControl
+      Align = Client
+      FullSize = True
+      Size.Width = 415.789489746093800000
+      Size.Height = 515.789489746093800000
+      Size.PlatformDefault = False
+      TabHeight = 49.000000000000000000
+      TabIndex = 1
+      TabOrder = 1
+      TabPosition = PlatformDefault
+      Sizes = (
+        415.789489746094s
+        466.789489746094s
+        415.789489746094s
+        466.789489746094s
+        415.789489746094s
+        466.789489746094s)
+      object MainMenu: TTabItem
+        CustomIcon = <
+          item
+          end>
+        IsSelected = False
+        Size.Width = 137.000000000000000000
+        Size.Height = 49.000000000000000000
+        Size.PlatformDefault = False
+        StyleLookup = 'tabitemtoprated'
+        TabOrder = 0
+        Text = #1055#1086#1076#1082#1083#1102#1095#1077#1085#1080#1077
+        ExplicitSize.cx = 50.000000000000000000
+        ExplicitSize.cy = 49.000000000000000000
+        object Rectangle3: TRectangle
+          Fill.Color = claCadetblue
+          Position.Y = -1.000000000000000000
+          Size.Width = 1920.000000000000000000
+          Size.Height = 1080.000000000000000000
+          Size.PlatformDefault = False
+          object GroupBoxConexion: TGroupBox
+            Position.X = 8.000000000000000000
+            Position.Y = 16.000000000000000000
+            Size.Width = 409.000000000000000000
+            Size.Height = 161.000000000000000000
+            Size.PlatformDefault = False
+            Text = 'Bluetooth'
+            TabOrder = 0
+            object ButtonConnect: TButton
+              Enabled = False
+              StyledSettings = [Family, Size, Style]
+              Hint = 'Connecto to Paired BT device using Servicce selected'
+              Position.X = 280.000000000000000000
+              Position.Y = 24.000000000000000000
+              Size.Width = 105.000000000000000000
+              Size.Height = 32.000000000000000000
+              Size.PlatformDefault = False
+              TabOrder = 0
+              Text = 'Connect'
+              ParentShowHint = False
+              ShowHint = True
+              OnClick = ButtonConnectClick
+            end
+            object ComboBoxDevices: TComboBox
+              Hint = 'Select a Device and Connect'
+              Position.X = 112.000000000000000000
+              Position.Y = 24.000000000000000000
+              Size.Width = 153.000000000000000000
+              Size.Height = 32.000000000000000000
+              Size.PlatformDefault = False
+              TabOrder = 2
+              OnChange = ComboBoxDevicesChange
+            end
+            object ComboBoxService: TComboBox
+              Hint = 'Select a Device and Connect'
+              Position.X = 112.000000000000000000
+              Position.Y = 77.000000000000000000
+              Size.Width = 273.000000000000000000
+              Size.Height = 32.000000000000000000
+              Size.PlatformDefault = False
+              TabOrder = 1
+              OnChange = ComboBoxServiceChange
+            end
+            object ButtonGetPaired: TButton
+              Cursor = crHandPoint
+              StyledSettings = [Family, Size, Style]
+              Hint = 'Get Paired BT devices in this '
+              Position.X = 16.000000000000000000
+              Position.Y = 24.000000000000000000
+              Size.Width = 80.000000000000000000
+              Size.Height = 32.000000000000000000
+              Size.PlatformDefault = False
+              TabOrder = 3
+              Text = 'Paired'
+              ParentShowHint = False
+              ShowHint = True
+              OnClick = ButtonGetPairedClick
+            end
+            object ButtonGetServices: TButton
+              Cursor = crHandPoint
+              StyledSettings = [Family, Size, Style]
+              Hint = 'Get Services available for Paired BT selected'
+              Position.X = 16.000000000000000000
+              Position.Y = 77.000000000000000000
+              Size.Width = 80.000000000000000000
+              Size.Height = 32.000000000000000000
+              Size.PlatformDefault = False
+              TabOrder = 4
+              Text = 'Services'
+              ParentShowHint = False
+              ShowHint = True
+              OnClick = ButtonGetServicesClick
+            end
+            object ButtonDisconnect: TButton
+              Enabled = False
+              Position.X = 16.000000000000000000
+              Position.Y = 120.000000000000000000
+              Size.Width = 369.000000000000000000
+              Size.Height = 25.000000000000000000
+              Size.PlatformDefault = False
+              TabOrder = 38
+              Text = 'Disconnect'
+              OnClick = ButtonDisconnectClick
+            end
+          end
+          object Memo1: TMemo
+            Touch.InteractiveGestures = [Pan, LongTap, DoubleTap]
+            DataDetectorTypes = []
+            Position.X = 24.000000000000000000
+            Position.Y = 248.000000000000000000
+            Size.Width = 353.000000000000000000
+            Size.Height = 185.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 1
+            Viewport.Width = 349.000000000000000000
+            Viewport.Height = 181.000000000000000000
+          end
+        end
+        object Circle1: TCircle
+          Fill.Color = claCrimson
+          Position.X = 24.000000000000000000
+          Position.Y = 191.000000000000000000
+          Size.Width = 41.000000000000000000
+          Size.Height = 42.000000000000000000
+          Size.PlatformDefault = False
+        end
+        object LabelOfConnect: TLabel
+          Position.X = 80.000000000000000000
+          Position.Y = 200.000000000000000000
+          Size.Width = 121.000000000000000000
+          Size.Height = 25.000000000000000000
+          Size.PlatformDefault = False
+          Text = 'Not Connected'
+          TabOrder = 2
+        end
+      end
+      object UpravlenieMenu: TTabItem
+        CustomIcon.Height = 3168
+        CustomIcon.Width = 4752
+        CustomIcon.LoadSize = 2
+        CustomIcon = <
+          item
+          end>
+        IsSelected = True
+        Size.Width = 137.000000000000000000
+        Size.Height = 49.000000000000000000
+        Size.PlatformDefault = False
+        StyleLookup = 'tabitemcustom'
+        TabOrder = 0
+        Text = #1059#1087#1088#1072#1074#1083#1077#1085#1080#1077
+        ExplicitSize.cx = 50.000000000000000000
+        ExplicitSize.cy = 49.000000000000000000
+        object Rectangle1: TRectangle
+          Fill.Color = claCadetblue
+          Size.Width = 1920.000000000000000000
+          Size.Height = 1080.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Color = claCornflowerblue
+          object ButtonDown: TButton
+            StyledSettings = [Family, Style]
+            Position.X = 176.000000000000000000
+            Position.Y = 256.000000000000000000
+            Size.Width = 70.000000000000000000
+            Size.Height = 70.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 1
+            Text = #9660
+            TextSettings.Font.Size = 30.000000000000000000
+            TextSettings.FontColor = claAliceblue
+            OnMouseDown = ButtonDownMouseDown
+            OnMouseUp = ButtonDownMouseUp
+          end
+          object ButtonLeft: TButton
+            StyledSettings = [Family, Style]
+            Position.X = 72.000000000000000000
+            Position.Y = 167.000000000000000000
+            Size.Width = 70.000000000000000000
+            Size.Height = 70.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 0
+            Text = #9664
+            TextSettings.Font.Size = 30.000000000000000000
+            TextSettings.FontColor = claAliceblue
+            OnMouseDown = ButtonLeftMouseDown
+            OnMouseUp = ButtonLeftMouseUp
+          end
+          object ButtonRight: TButton
+            StyledSettings = [Family, Style]
+            Position.X = 264.000000000000000000
+            Position.Y = 167.000000000000000000
+            Size.Width = 70.000000000000000000
+            Size.Height = 70.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 2
+            Text = #9654
+            TextSettings.Font.Size = 30.000000000000000000
+            TextSettings.FontColor = claAliceblue
+            OnMouseDown = ButtonRightMouseDown
+            OnMouseUp = ButtonRightMouseUp
+          end
+          object ButtonUp: TButton
+            StyledSettings = [Family, Style]
+            Position.X = 168.000000000000000000
+            Position.Y = 71.000000000000000000
+            Size.Width = 70.000000000000000000
+            Size.Height = 70.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 3
+            Text = #9650
+            TextSettings.Font.Size = 30.000000000000000000
+            TextSettings.FontColor = claAliceblue
+            OnMouseDown = ButtonUpMouseDown
+            OnMouseUp = ButtonUpMouseUp
+          end
+        end
+        object TrackBarSpeed: TTrackBar
+          CanParentFocus = True
+          Max = 10.000000000000000000
+          Orientation = Horizontal
+          Position.X = 120.000000000000000000
+          Position.Y = 375.000000000000000000
+          Size.Width = 177.000000000000000000
+          Size.Height = 19.000000000000000000
+          Size.PlatformDefault = False
+          TabOrder = 1
+          Value = 10.000000000000000000
+          OnChange = TrackBarSpeedChange
+        end
+      end
+      object SettingsMenu: TTabItem
+        CustomIcon = <
+          item
+          end>
+        IsSelected = False
+        Size.Width = 139.000000000000000000
+        Size.Height = 49.000000000000000000
+        Size.PlatformDefault = False
+        StyleLookup = ''
+        TabOrder = 0
+        Text = #1053#1072#1089#1090#1088#1086#1081#1082#1080
+        ExplicitSize.cx = 132.000000000000000000
+        ExplicitSize.cy = 49.000000000000000000
+        object Rectangle2: TRectangle
+          Fill.Color = claCadetblue
+          Size.Width = 1920.000000000000000000
+          Size.Height = 1080.000000000000000000
+          Size.PlatformDefault = False
+          object ButtonChangeTheme: TButton
+            Position.X = 8.000000000000000000
+            Position.Y = 31.000000000000000000
+            Size.Width = 201.000000000000000000
+            Size.Height = 22.000000000000000000
+            Size.PlatformDefault = False
+            TabOrder = 0
+            Text = #1048#1079#1084#1077#1085#1080#1090#1100' '#1090#1077#1084#1091
+            OnClick = ButtonChangeThemeClick
+          end
+          object ColorListBox1: TColorListBox
+            Position.X = 8.000000000000000000
+            Position.Y = 64.000000000000000000
+            TabOrder = 1
+            Color = claWhite
+            ItemIndex = 143
+            DefaultItemStyles.ItemStyle = ''
+            DefaultItemStyles.GroupHeaderStyle = ''
+            DefaultItemStyles.GroupFooterStyle = ''
+            Viewport.Width = 180.000000000000000000
+            Viewport.Height = 196.000000000000000000
+          end
+        end
+      end
+    end
+  end
+  object Timer1: TTimer
+    Interval = 0
+    OnTimer = Timer1Timer
+    Left = 280
+    Top = 8
+  end
+  object BluetoothLink: TBluetooth
+    Enabled = True
+    Left = 48
+    Top = 8
+  end
+end

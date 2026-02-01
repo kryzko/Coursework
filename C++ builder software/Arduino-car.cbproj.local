@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<ActiveMobileDevice>
+		<NoProfile Android="AAH82041046015"/>
+	</ActiveMobileDevice>
+	<Transactions>
+    <Transaction>1899.12.30 00:00:00.000.094,=C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\davewareLogo.png</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.221,C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\Unit2.cpp=C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\BTReadThread.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.951,=C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\Unit2.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.390,=C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\Unit2.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.598,C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\BlueToothSetting.h=C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\Unit1.h</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.926,C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\davewareLogo.png=</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.969,C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\BTConfig.cpp=</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.264,C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\BTConfig.cpp=C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\Unit2.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.064,C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\BlueTooth.cpp=</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.334,C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\Riego2031.cbproj=C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\Irrigation3031.cbproj</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.544,C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\Riego2031.cbproj=C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\TabbedApplication.cbproj</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.827,C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\Unit1.fmx=C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\BlueTooth.fmx</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.221,C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\Unit2.h=C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\BTReadThread.h</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.129,=C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\Unit1.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.739,=C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\Unit1.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.827,C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\Unit1.cpp=C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\BlueTooth.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.598,C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\BlueToothSetting.fmx=C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\Unit1.fmx</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.665,C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\Irrigation3021.cbproj=C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\Irrigation3031.cbproj</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.827,C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\Unit1.h=C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\BlueTooth.h</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.504,C:\Users\0krys\OneDrive\Рабочий стол\kursach\CPP_BUILDER\Arduino-car.cbproj=C:\Users\0krys\OneDrive\Рабочий стол\kursach\CPP_BUILDER\Irrigation3021.cbproj</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.264,C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\BTConfig.h=C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\Unit2.h</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.598,C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\BlueToothSetting.cpp=C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\Unit1.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.667,C:\Users\davem\Documents\Embarcadero\Studio\Projects\Multi 001\BlueToothSetting.cpp=</Transaction>
+  </Transactions>
+	<ProjectSortOrder AutoSort="0" SortType="0">
+    <File Path="TabbedTemplate.cpp"/>
+    <File Path="TabbedTemplate.cpp"/>
+    <File Path="TabbedTemplate.fmx"/>
+    <File Path="TabbedTemplate.h"/>
+    <File Path="TabbedApplicationPCH.h"/>
+    <File Path="Arduino-car.cpp"/>
+    <File Path="BTReadThread.cpp"/>
+    <File Path="BTReadThread.cpp"/>
+    <File Path="BTReadThread.h"/>
+  </ProjectSortOrder>
+</BorlandProject>
